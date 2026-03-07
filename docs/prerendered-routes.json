@@ -1,0 +1,7 @@
+{
+  "routes": {
+    "/RickandMorthy": {},
+    "/RickandMorthy/Characters": {},
+    "/RickandMorthy/characters": {}
+  }
+}
